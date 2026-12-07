@@ -1,0 +1,43 @@
+{
+  "api": {
+    "noauth": 401,
+    "wrong_url": 404,
+    "30_recovered": 3
+  },
+  "classification": {},
+  "extraction": {
+    "statuses": {
+      "valid": 146,
+      "manual_review": 4
+    },
+    "first_errors": {
+      "invalid_json": 16,
+      "schema": 16
+    },
+    "rate_limits": 23
+  },
+  "rag": {
+    "chunks": 13,
+    "top3": 12,
+    "facts": 12,
+    "fallbacks": 4,
+    "threshold": 0.31884780526161194,
+    "answerable_range": [
+      0.333993136882782,
+      0.6365548372268677
+    ],
+    "unanswerable": [
+      0.06939202547073364,
+      -0.046615004539489746,
+      0.2954450249671936,
+      0.3037024736404419
+    ],
+    "keyword_correct": 9
+  },
+  "small_chunks": {
+    "count": 25,
+    "top3_file_hits": 12,
+    "expected_fact_in_top3": 11,
+    "grounded_fact_answers": 8
+  }
+}
